@@ -230,32 +230,32 @@
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Ads.AdManager.V1": 120
+            "Google.Ads.AdManager.V1": 125
           }
         },
         "go_package": {
           "valueCounts": {
-            "google.golang.org/genproto/googleapis/ads/admanager/v1;admanager": 120
+            "google.golang.org/genproto/googleapis/ads/admanager/v1;admanager": 125
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 120
+            "true": 125
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.ads.admanager.v1": 120
+            "com.google.ads.admanager.v1": 125
           }
         },
         "php_namespace": {
           "valueCounts": {
-            "Google\\Ads\\AdManager\\V1": 120
+            "Google\\Ads\\AdManager\\V1": 125
           }
         },
         "ruby_package": {
           "valueCounts": {
-            "Google::Ads::AdManager::V1": 120
+            "Google::Ads::AdManager::V1": 125
           }
         }
       },
@@ -389,6 +389,72 @@
           "fullName": "google.ads.admanager.v1.AdUnitService",
           "methods": [
             {
+              "shortName": "BatchActivateAdUnits",
+              "fullName": "google.ads.admanager.v1.AdUnitService.BatchActivateAdUnits",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/adUnits:batchActivate"
+                }
+              ]
+            },
+            {
+              "shortName": "BatchArchiveAdUnits",
+              "fullName": "google.ads.admanager.v1.AdUnitService.BatchArchiveAdUnits",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/adUnits:batchArchive"
+                }
+              ]
+            },
+            {
+              "shortName": "BatchCreateAdUnits",
+              "fullName": "google.ads.admanager.v1.AdUnitService.BatchCreateAdUnits",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/adUnits:batchCreate"
+                }
+              ]
+            },
+            {
+              "shortName": "BatchDeactivateAdUnits",
+              "fullName": "google.ads.admanager.v1.AdUnitService.BatchDeactivateAdUnits",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/adUnits:batchDeactivate"
+                }
+              ]
+            },
+            {
+              "shortName": "BatchUpdateAdUnits",
+              "fullName": "google.ads.admanager.v1.AdUnitService.BatchUpdateAdUnits",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/adUnits:batchUpdate"
+                }
+              ]
+            },
+            {
+              "shortName": "CreateAdUnit",
+              "fullName": "google.ads.admanager.v1.AdUnitService.CreateAdUnit",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/adUnits"
+                }
+              ]
+            },
+            {
               "shortName": "GetAdUnit",
               "fullName": "google.ads.admanager.v1.AdUnitService.GetAdUnit",
               "mode": "UNARY",
@@ -418,6 +484,17 @@
                 {
                   "httpMethod": "GET",
                   "path": "/v1/{parent=networks/*}/adUnits"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateAdUnit",
+              "fullName": "google.ads.admanager.v1.AdUnitService.UpdateAdUnit",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v1/{ad_unit.name=networks/*/adUnits/*}"
                 }
               ]
             }
@@ -930,6 +1007,61 @@
           "fullName": "google.ads.admanager.v1.CustomTargetingKeyService",
           "methods": [
             {
+              "shortName": "BatchActivateCustomTargetingKeys",
+              "fullName": "google.ads.admanager.v1.CustomTargetingKeyService.BatchActivateCustomTargetingKeys",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/customTargetingKeys:batchActivate"
+                }
+              ]
+            },
+            {
+              "shortName": "BatchCreateCustomTargetingKeys",
+              "fullName": "google.ads.admanager.v1.CustomTargetingKeyService.BatchCreateCustomTargetingKeys",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/customTargetingKeys:batchCreate"
+                }
+              ]
+            },
+            {
+              "shortName": "BatchDeactivateCustomTargetingKeys",
+              "fullName": "google.ads.admanager.v1.CustomTargetingKeyService.BatchDeactivateCustomTargetingKeys",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/customTargetingKeys:batchDeactivate"
+                }
+              ]
+            },
+            {
+              "shortName": "BatchUpdateCustomTargetingKeys",
+              "fullName": "google.ads.admanager.v1.CustomTargetingKeyService.BatchUpdateCustomTargetingKeys",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/customTargetingKeys:batchUpdate"
+                }
+              ]
+            },
+            {
+              "shortName": "CreateCustomTargetingKey",
+              "fullName": "google.ads.admanager.v1.CustomTargetingKeyService.CreateCustomTargetingKey",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=networks/*}/customTargetingKeys"
+                }
+              ]
+            },
+            {
               "shortName": "GetCustomTargetingKey",
               "fullName": "google.ads.admanager.v1.CustomTargetingKeyService.GetCustomTargetingKey",
               "mode": "UNARY",
@@ -948,6 +1080,17 @@
                 {
                   "httpMethod": "GET",
                   "path": "/v1/{parent=networks/*}/customTargetingKeys"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateCustomTargetingKey",
+              "fullName": "google.ads.admanager.v1.CustomTargetingKeyService.UpdateCustomTargetingKey",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v1/{custom_targeting_key.name=networks/*/customTargetingKeys/*}"
                 }
               ]
             }
@@ -1168,6 +1311,34 @@
                 {
                   "httpMethod": "GET",
                   "path": "/v1/{parent=networks/*}/geoTargets"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shortName": "LineItemService",
+          "fullName": "google.ads.admanager.v1.LineItemService",
+          "methods": [
+            {
+              "shortName": "GetLineItem",
+              "fullName": "google.ads.admanager.v1.LineItemService.GetLineItem",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{name=networks/*/lineItems/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListLineItems",
+              "fullName": "google.ads.admanager.v1.LineItemService.ListLineItems",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{parent=networks/*}/lineItems"
                 }
               ]
             }
@@ -1962,6 +2133,7 @@
         "google.ads.admanager.v1.DeviceManufacturerService",
         "google.ads.admanager.v1.EntitySignalsMappingService",
         "google.ads.admanager.v1.GeoTargetService",
+        "google.ads.admanager.v1.LineItemService",
         "google.ads.admanager.v1.MobileCarrierService",
         "google.ads.admanager.v1.MobileDeviceService",
         "google.ads.admanager.v1.MobileDeviceSubmodelService",
@@ -35255,6 +35427,110 @@
       "nameInServiceConfig": "apihub.googleapis.com"
     },
     {
+      "id": "google.cloud.apiregistry.v1beta",
+      "directory": "google/cloud/apiregistry/v1beta",
+      "version": "v1beta",
+      "majorVersion": "v1",
+      "hostName": "cloudapiregistry.googleapis.com",
+      "title": "Cloud API Registry API",
+      "description": "<UNKNOWN - NO SERVICE CONFIG DOCUMENTATION SUMMARY>",
+      "importDirectories": [
+        "google/api",
+        "google/cloud/apiregistry/v1beta",
+        "google/protobuf"
+      ],
+      "options": {
+        "csharp_namespace": {
+          "valueCounts": {
+            "Google.Cloud.ApiRegistry.V1Beta": 3
+          }
+        },
+        "go_package": {
+          "valueCounts": {
+            "cloud.google.com/go/apiregistry/apiv1beta/apiregistrypb;apiregistrypb": 3
+          }
+        },
+        "java_multiple_files": {
+          "valueCounts": {
+            "true": 3
+          }
+        },
+        "java_package": {
+          "valueCounts": {
+            "com.google.cloud.apiregistry.v1beta": 3
+          }
+        },
+        "php_namespace": {
+          "valueCounts": {
+            "Google\\Cloud\\ApiRegistry\\V1beta": 3
+          }
+        },
+        "ruby_package": {
+          "valueCounts": {
+            "Google::Cloud::ApiRegistry::V1beta": 3
+          }
+        }
+      },
+      "services": [
+        {
+          "shortName": "CloudApiRegistry",
+          "fullName": "google.cloud.apiregistry.v1beta.CloudApiRegistry",
+          "methods": [
+            {
+              "shortName": "GetMcpServer",
+              "fullName": "google.cloud.apiregistry.v1beta.CloudApiRegistry.GetMcpServer",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1beta/{name=projects/*/locations/*/mcpServers/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "GetMcpTool",
+              "fullName": "google.cloud.apiregistry.v1beta.CloudApiRegistry.GetMcpTool",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1beta/{name=projects/*/locations/*/mcpServers/*/mcpTools/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListMcpServers",
+              "fullName": "google.cloud.apiregistry.v1beta.CloudApiRegistry.ListMcpServers",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1beta/{parent=projects/*/locations/*}/mcpServers"
+                }
+              ]
+            },
+            {
+              "shortName": "ListMcpTools",
+              "fullName": "google.cloud.apiregistry.v1beta.CloudApiRegistry.ListMcpTools",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1beta/{parent=projects/*/locations/*/mcpServers/*}/mcpTools"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "configFile": "cloudapiregistry_v1beta.yaml",
+      "serviceConfigApiNames": [
+        "google.cloud.apiregistry.v1beta.CloudApiRegistry",
+        "google.cloud.location.Locations"
+      ],
+      "nameInServiceConfig": "cloudapiregistry.googleapis.com"
+    },
+    {
       "id": "google.cloud.apphub.v1",
       "directory": "google/cloud/apphub/v1",
       "version": "v1",
@@ -37170,32 +37446,32 @@
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Cloud.BackupDR.V1": 9
+            "Google.Cloud.BackupDR.V1": 10
           }
         },
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/backupdr/apiv1/backupdrpb;backupdrpb": 9
+            "cloud.google.com/go/backupdr/apiv1/backupdrpb;backupdrpb": 10
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 9
+            "true": 10
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.cloud.backupdr.v1": 9
+            "com.google.cloud.backupdr.v1": 10
           }
         },
         "php_namespace": {
           "valueCounts": {
-            "Google\\Cloud\\BackupDR\\V1": 9
+            "Google\\Cloud\\BackupDR\\V1": 10
           }
         },
         "ruby_package": {
           "valueCounts": {
-            "Google::Cloud::BackupDR::V1": 9
+            "Google::Cloud::BackupDR::V1": 10
           }
         }
       },
@@ -37612,11 +37888,29 @@
               ]
             }
           ]
+        },
+        {
+          "shortName": "BackupDrProtectionSummary",
+          "fullName": "google.cloud.backupdr.v1.BackupDrProtectionSummary",
+          "methods": [
+            {
+              "shortName": "ListResourceBackupConfigs",
+              "fullName": "google.cloud.backupdr.v1.BackupDrProtectionSummary.ListResourceBackupConfigs",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{parent=projects/*/locations/*}/resourceBackupConfigs"
+                }
+              ]
+            }
+          ]
         }
       ],
       "configFile": "backupdr_v1.yaml",
       "serviceConfigApiNames": [
         "google.cloud.backupdr.v1.BackupDR",
+        "google.cloud.backupdr.v1.BackupDrProtectionSummary",
         "google.cloud.location.Locations",
         "google.iam.v1.IAMPolicy",
         "google.longrunning.Operations"
@@ -45386,6 +45680,10 @@
                 {
                   "httpMethod": "GET",
                   "path": "/v1/{account=accounts/*}:listSubscribers"
+                },
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{integrator=integrators/*}:listSubscribers"
                 }
               ]
             },
@@ -45452,6 +45750,10 @@
                 {
                   "httpMethod": "POST",
                   "path": "/v1/{account=accounts/*}:register"
+                },
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{integrator=integrators/*}:registerSubscriber"
                 }
               ]
             },
@@ -45507,6 +45809,10 @@
                 {
                   "httpMethod": "POST",
                   "path": "/v1/{account=accounts/*}:unregister"
+                },
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{integrator=integrators/*}:unregisterSubscriber"
                 }
               ]
             },
@@ -47858,6 +48164,23 @@
           ]
         },
         {
+          "shortName": "Advice",
+          "fullName": "google.cloud.compute.v1.Advice",
+          "methods": [
+            {
+              "shortName": "CalendarMode",
+              "fullName": "google.cloud.compute.v1.Advice.CalendarMode",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/regions/{region}/advice/calendarMode"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "shortName": "Autoscalers",
           "fullName": "google.cloud.compute.v1.Autoscalers",
           "methods": [
@@ -48266,6 +48589,67 @@
                 {
                   "httpMethod": "PUT",
                   "path": "/compute/v1/projects/{project}/global/backendServices/{backend_service}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shortName": "CrossSiteNetworks",
+          "fullName": "google.cloud.compute.v1.CrossSiteNetworks",
+          "methods": [
+            {
+              "shortName": "Delete",
+              "fullName": "google.cloud.compute.v1.CrossSiteNetworks.Delete",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks/{cross_site_network}"
+                }
+              ]
+            },
+            {
+              "shortName": "Get",
+              "fullName": "google.cloud.compute.v1.CrossSiteNetworks.Get",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks/{cross_site_network}"
+                }
+              ]
+            },
+            {
+              "shortName": "Insert",
+              "fullName": "google.cloud.compute.v1.CrossSiteNetworks.Insert",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks"
+                }
+              ]
+            },
+            {
+              "shortName": "List",
+              "fullName": "google.cloud.compute.v1.CrossSiteNetworks.List",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks"
+                }
+              ]
+            },
+            {
+              "shortName": "Patch",
+              "fullName": "google.cloud.compute.v1.CrossSiteNetworks.Patch",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks/{cross_site_network}"
                 }
               ]
             }
@@ -48861,6 +49245,17 @@
               ]
             },
             {
+              "shortName": "TestIamPermissions",
+              "fullName": "google.cloud.compute.v1.Firewalls.TestIamPermissions",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/global/firewalls/{resource}/testIamPermissions"
+                }
+              ]
+            },
+            {
               "shortName": "Update",
               "fullName": "google.cloud.compute.v1.Firewalls.Update",
               "mode": "UNARY",
@@ -48962,6 +49357,89 @@
                 {
                   "httpMethod": "POST",
                   "path": "/compute/v1/projects/{project}/regions/{region}/forwardingRules/{forwarding_rule}/setTarget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shortName": "FutureReservations",
+          "fullName": "google.cloud.compute.v1.FutureReservations",
+          "methods": [
+            {
+              "shortName": "AggregatedList",
+              "fullName": "google.cloud.compute.v1.FutureReservations.AggregatedList",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/aggregated/futureReservations"
+                }
+              ]
+            },
+            {
+              "shortName": "Cancel",
+              "fullName": "google.cloud.compute.v1.FutureReservations.Cancel",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/futureReservations/{future_reservation}/cancel"
+                }
+              ]
+            },
+            {
+              "shortName": "Delete",
+              "fullName": "google.cloud.compute.v1.FutureReservations.Delete",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/futureReservations/{future_reservation}"
+                }
+              ]
+            },
+            {
+              "shortName": "Get",
+              "fullName": "google.cloud.compute.v1.FutureReservations.Get",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/futureReservations/{future_reservation}"
+                }
+              ]
+            },
+            {
+              "shortName": "Insert",
+              "fullName": "google.cloud.compute.v1.FutureReservations.Insert",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/futureReservations"
+                }
+              ]
+            },
+            {
+              "shortName": "List",
+              "fullName": "google.cloud.compute.v1.FutureReservations.List",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/futureReservations"
+                }
+              ]
+            },
+            {
+              "shortName": "Update",
+              "fullName": "google.cloud.compute.v1.FutureReservations.Update",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/futureReservations/{future_reservation}"
                 }
               ]
             }
@@ -55231,6 +55709,17 @@
               ]
             },
             {
+              "shortName": "GetIamPolicy",
+              "fullName": "google.cloud.compute.v1.ReservationBlocks.GetIamPolicy",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/reservations/{parent_resource}/reservationBlocks/{resource}/getIamPolicy"
+                }
+              ]
+            },
+            {
               "shortName": "List",
               "fullName": "google.cloud.compute.v1.ReservationBlocks.List",
               "mode": "UNARY",
@@ -55251,6 +55740,28 @@
                   "path": "/compute/v1/projects/{project}/zones/{zone}/reservations/{reservation}/reservationBlocks/{reservation_block}/performMaintenance"
                 }
               ]
+            },
+            {
+              "shortName": "SetIamPolicy",
+              "fullName": "google.cloud.compute.v1.ReservationBlocks.SetIamPolicy",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/reservations/{parent_resource}/reservationBlocks/{resource}/setIamPolicy"
+                }
+              ]
+            },
+            {
+              "shortName": "TestIamPermissions",
+              "fullName": "google.cloud.compute.v1.ReservationBlocks.TestIamPermissions",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/reservations/{parent_resource}/reservationBlocks/{resource}/testIamPermissions"
+                }
+              ]
             }
           ]
         },
@@ -55266,6 +55777,17 @@
                 {
                   "httpMethod": "GET",
                   "path": "/compute/v1/projects/{project}/zones/{zone}/{parent_name}/reservationSubBlocks/{reservation_sub_block}"
+                }
+              ]
+            },
+            {
+              "shortName": "GetIamPolicy",
+              "fullName": "google.cloud.compute.v1.ReservationSubBlocks.GetIamPolicy",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/{parent_resource}/reservationSubBlocks/{resource}/getIamPolicy"
                 }
               ]
             },
@@ -55299,6 +55821,28 @@
                 {
                   "httpMethod": "POST",
                   "path": "/compute/v1/projects/{project}/zones/{zone}/{parent_name}/reservationSubBlocks/{reservation_sub_block}/reportFaulty"
+                }
+              ]
+            },
+            {
+              "shortName": "SetIamPolicy",
+              "fullName": "google.cloud.compute.v1.ReservationSubBlocks.SetIamPolicy",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/{parent_resource}/reservationSubBlocks/{resource}/setIamPolicy"
+                }
+              ]
+            },
+            {
+              "shortName": "TestIamPermissions",
+              "fullName": "google.cloud.compute.v1.ReservationSubBlocks.TestIamPermissions",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/zones/{zone}/{parent_resource}/reservationSubBlocks/{resource}/testIamPermissions"
                 }
               ]
             }
@@ -57616,6 +58160,67 @@
           ]
         },
         {
+          "shortName": "WireGroups",
+          "fullName": "google.cloud.compute.v1.WireGroups",
+          "methods": [
+            {
+              "shortName": "Delete",
+              "fullName": "google.cloud.compute.v1.WireGroups.Delete",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks/{cross_site_network}/wireGroups/{wire_group}"
+                }
+              ]
+            },
+            {
+              "shortName": "Get",
+              "fullName": "google.cloud.compute.v1.WireGroups.Get",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks/{cross_site_network}/wireGroups/{wire_group}"
+                }
+              ]
+            },
+            {
+              "shortName": "Insert",
+              "fullName": "google.cloud.compute.v1.WireGroups.Insert",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks/{cross_site_network}/wireGroups"
+                }
+              ]
+            },
+            {
+              "shortName": "List",
+              "fullName": "google.cloud.compute.v1.WireGroups.List",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks/{cross_site_network}/wireGroups"
+                }
+              ]
+            },
+            {
+              "shortName": "Patch",
+              "fullName": "google.cloud.compute.v1.WireGroups.Patch",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/compute/v1/projects/{project}/global/crossSiteNetworks/{cross_site_network}/wireGroups/{wire_group}"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "shortName": "ZoneOperations",
           "fullName": "google.cloud.compute.v1.ZoneOperations",
           "methods": [
@@ -59793,12 +60398,56 @@
               ]
             },
             {
+              "shortName": "Delete",
+              "fullName": "google.cloud.compute.v1beta.GlobalVmExtensionPolicies.Delete",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/beta/projects/{project}/global/vmExtensionPolicies/{global_vm_extension_policy}/delete"
+                }
+              ]
+            },
+            {
               "shortName": "Get",
               "fullName": "google.cloud.compute.v1beta.GlobalVmExtensionPolicies.Get",
               "mode": "UNARY",
               "bindings": [
                 {
                   "httpMethod": "GET",
+                  "path": "/compute/beta/projects/{project}/global/vmExtensionPolicies/{global_vm_extension_policy}"
+                }
+              ]
+            },
+            {
+              "shortName": "Insert",
+              "fullName": "google.cloud.compute.v1beta.GlobalVmExtensionPolicies.Insert",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/beta/projects/{project}/global/vmExtensionPolicies"
+                }
+              ]
+            },
+            {
+              "shortName": "List",
+              "fullName": "google.cloud.compute.v1beta.GlobalVmExtensionPolicies.List",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/beta/projects/{project}/global/vmExtensionPolicies"
+                }
+              ]
+            },
+            {
+              "shortName": "Update",
+              "fullName": "google.cloud.compute.v1beta.GlobalVmExtensionPolicies.Update",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
                   "path": "/compute/beta/projects/{project}/global/vmExtensionPolicies/{global_vm_extension_policy}"
                 }
               ]
@@ -62677,6 +63326,17 @@
               ]
             },
             {
+              "shortName": "CancelRequestRemovePeering",
+              "fullName": "google.cloud.compute.v1beta.Networks.CancelRequestRemovePeering",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/beta/projects/{project}/global/networks/{network}/cancelRequestRemovePeering"
+                }
+              ]
+            },
+            {
               "shortName": "Delete",
               "fullName": "google.cloud.compute.v1beta.Networks.Delete",
               "mode": "UNARY",
@@ -64901,6 +65561,17 @@
                 {
                   "httpMethod": "POST",
                   "path": "/compute/beta/projects/{project}/regions/{region}/instanceGroupManagers/{instance_group_manager}/abandonInstances"
+                }
+              ]
+            },
+            {
+              "shortName": "AdoptInstances",
+              "fullName": "google.cloud.compute.v1beta.RegionInstanceGroupManagers.AdoptInstances",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/beta/projects/{project}/regions/{region}/instanceGroupManagers/{instance_group_manager}/adoptInstances"
                 }
               ]
             },
@@ -67152,6 +67823,106 @@
                 {
                   "httpMethod": "POST",
                   "path": "/compute/beta/projects/{project}/regions/{region}/resourcePolicies/{resource}/testIamPermissions"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shortName": "RolloutPlans",
+          "fullName": "google.cloud.compute.v1beta.RolloutPlans",
+          "methods": [
+            {
+              "shortName": "Delete",
+              "fullName": "google.cloud.compute.v1beta.RolloutPlans.Delete",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/compute/beta/projects/{project}/global/rolloutPlans/{rollout_plan}"
+                }
+              ]
+            },
+            {
+              "shortName": "Get",
+              "fullName": "google.cloud.compute.v1beta.RolloutPlans.Get",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/beta/projects/{project}/global/rolloutPlans/{rollout_plan}"
+                }
+              ]
+            },
+            {
+              "shortName": "Insert",
+              "fullName": "google.cloud.compute.v1beta.RolloutPlans.Insert",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/compute/beta/projects/{project}/global/rolloutPlans"
+                }
+              ]
+            },
+            {
+              "shortName": "List",
+              "fullName": "google.cloud.compute.v1beta.RolloutPlans.List",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/beta/projects/{project}/global/rolloutPlans"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shortName": "Rollouts",
+          "fullName": "google.cloud.compute.v1beta.Rollouts",
+          "methods": [
+            {
+              "shortName": "Cancel",
+              "fullName": "google.cloud.compute.v1beta.Rollouts.Cancel",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/compute/beta/projects/{project}/global/rollouts/{rollout}"
+                }
+              ]
+            },
+            {
+              "shortName": "Delete",
+              "fullName": "google.cloud.compute.v1beta.Rollouts.Delete",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/compute/beta/projects/{project}/global/rollouts/{rollout}"
+                }
+              ]
+            },
+            {
+              "shortName": "Get",
+              "fullName": "google.cloud.compute.v1beta.Rollouts.Get",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/beta/projects/{project}/global/rollouts/{rollout}"
+                }
+              ]
+            },
+            {
+              "shortName": "List",
+              "fullName": "google.cloud.compute.v1beta.Rollouts.List",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/compute/beta/projects/{project}/global/rollouts"
                 }
               ]
             }
@@ -70143,6 +70914,17 @@
               ]
             },
             {
+              "shortName": "GetAutoMigrationConfig",
+              "fullName": "google.cloud.config.v1.Config.GetAutoMigrationConfig",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{name=projects/*/locations/*/autoMigrationConfig}"
+                }
+              ]
+            },
+            {
               "shortName": "GetDeployment",
               "fullName": "google.cloud.config.v1.Config.GetDeployment",
               "mode": "UNARY",
@@ -70326,6 +71108,17 @@
                 {
                   "httpMethod": "POST",
                   "path": "/v1/{name=projects/*/locations/*/deployments/*}:unlock"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateAutoMigrationConfig",
+              "fullName": "google.cloud.config.v1.Config.UpdateAutoMigrationConfig",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v1/{auto_migration_config.name=projects/*/locations/*/autoMigrationConfig}"
                 }
               ]
             },
@@ -72920,37 +73713,39 @@
       "description": "Database Center provides an organization-wide, cross-product fleet health platform to eliminate the overhead, complexity, and risk associated with aggregating and summarizing health signals through custom dashboards. Through Database Center’s fleet health dashboard and API, database platform teams that are responsible for reliability, compliance, security, cost, and administration of database fleets will now have a single pane of glass that pinpoints issues relevant to each team.",
       "importDirectories": [
         "google/api",
-        "google/cloud/databasecenter/v1beta"
+        "google/cloud/databasecenter/v1beta",
+        "google/protobuf",
+        "google/type"
       ],
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Cloud.DatabaseCenter.V1Beta": 2
+            "Google.Cloud.DatabaseCenter.V1Beta": 8
           }
         },
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/databasecenter/apiv1beta/databasecenterpb;databasecenterpb": 2
+            "cloud.google.com/go/databasecenter/apiv1beta/databasecenterpb;databasecenterpb": 8
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 2
+            "true": 8
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.cloud.databasecenter.v1beta": 2
+            "com.google.cloud.databasecenter.v1beta": 8
           }
         },
         "php_namespace": {
           "valueCounts": {
-            "Google\\Cloud\\DatabaseCenter\\V1beta": 2
+            "Google\\Cloud\\DatabaseCenter\\V1beta": 8
           }
         },
         "ruby_package": {
           "valueCounts": {
-            "Google::Cloud::DatabaseCenter::V1beta": 2
+            "Google::Cloud::DatabaseCenter::V1beta": 8
           }
         }
       },
@@ -72959,6 +73754,28 @@
           "shortName": "DatabaseCenter",
           "fullName": "google.cloud.databasecenter.v1beta.DatabaseCenter",
           "methods": [
+            {
+              "shortName": "AggregateFleet",
+              "fullName": "google.cloud.databasecenter.v1beta.DatabaseCenter.AggregateFleet",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1beta:aggregateFleet"
+                }
+              ]
+            },
+            {
+              "shortName": "QueryDatabaseResourceGroups",
+              "fullName": "google.cloud.databasecenter.v1beta.DatabaseCenter.QueryDatabaseResourceGroups",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1beta:queryDatabaseResourceGroups"
+                }
+              ]
+            },
             {
               "shortName": "QueryProducts",
               "fullName": "google.cloud.databasecenter.v1beta.DatabaseCenter.QueryProducts",
@@ -83862,27 +84679,27 @@
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Cloud.Dialogflow.V2": 25
+            "Google.Cloud.Dialogflow.V2": 31
           }
         },
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/dialogflow/apiv2/dialogflowpb;dialogflowpb": 25
+            "cloud.google.com/go/dialogflow/apiv2/dialogflowpb;dialogflowpb": 31
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 25
+            "true": 31
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.cloud.dialogflow.v2": 25
+            "com.google.cloud.dialogflow.v2": 31
           }
         },
         "objc_class_prefix": {
           "valueCounts": {
-            "DF": 25
+            "DF": 31
           }
         }
       },
@@ -85167,6 +85984,56 @@
           ]
         },
         {
+          "shortName": "GeneratorEvaluations",
+          "fullName": "google.cloud.dialogflow.v2.GeneratorEvaluations",
+          "methods": [
+            {
+              "shortName": "CreateGeneratorEvaluation",
+              "fullName": "google.cloud.dialogflow.v2.GeneratorEvaluations.CreateGeneratorEvaluation",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v2/{parent=projects/*/locations/*/generators/*}/evaluations"
+                }
+              ]
+            },
+            {
+              "shortName": "DeleteGeneratorEvaluation",
+              "fullName": "google.cloud.dialogflow.v2.GeneratorEvaluations.DeleteGeneratorEvaluation",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/v2/{name=projects/*/locations/*/generators/*/evaluations/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "GetGeneratorEvaluation",
+              "fullName": "google.cloud.dialogflow.v2.GeneratorEvaluations.GetGeneratorEvaluation",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v2/{name=projects/*/locations/*/generators/*/evaluations/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListGeneratorEvaluations",
+              "fullName": "google.cloud.dialogflow.v2.GeneratorEvaluations.ListGeneratorEvaluations",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v2/{parent=projects/*/locations/*/generators/*}/evaluations"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "shortName": "Generators",
           "fullName": "google.cloud.dialogflow.v2.Generators",
           "methods": [
@@ -85757,6 +86624,128 @@
           ]
         },
         {
+          "shortName": "SipTrunks",
+          "fullName": "google.cloud.dialogflow.v2.SipTrunks",
+          "methods": [
+            {
+              "shortName": "CreateSipTrunk",
+              "fullName": "google.cloud.dialogflow.v2.SipTrunks.CreateSipTrunk",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v2/{parent=projects/*/locations/*}/sipTrunks"
+                }
+              ]
+            },
+            {
+              "shortName": "DeleteSipTrunk",
+              "fullName": "google.cloud.dialogflow.v2.SipTrunks.DeleteSipTrunk",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/v2/{name=projects/*/locations/*/sipTrunks/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "GetSipTrunk",
+              "fullName": "google.cloud.dialogflow.v2.SipTrunks.GetSipTrunk",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v2/{name=projects/*/locations/*/sipTrunks/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListSipTrunks",
+              "fullName": "google.cloud.dialogflow.v2.SipTrunks.ListSipTrunks",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v2/{parent=projects/*/locations/*}/sipTrunks"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateSipTrunk",
+              "fullName": "google.cloud.dialogflow.v2.SipTrunks.UpdateSipTrunk",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v2/{sip_trunk.name=projects/*/locations/*/sipTrunks/*}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shortName": "Tools",
+          "fullName": "google.cloud.dialogflow.v2.Tools",
+          "methods": [
+            {
+              "shortName": "CreateTool",
+              "fullName": "google.cloud.dialogflow.v2.Tools.CreateTool",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v2/{parent=projects/*/locations/*}/tools"
+                }
+              ]
+            },
+            {
+              "shortName": "DeleteTool",
+              "fullName": "google.cloud.dialogflow.v2.Tools.DeleteTool",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/v2/{name=projects/*/locations/*/tools/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "GetTool",
+              "fullName": "google.cloud.dialogflow.v2.Tools.GetTool",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v2/{name=projects/*/locations/*/tools/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListTools",
+              "fullName": "google.cloud.dialogflow.v2.Tools.ListTools",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v2/{parent=projects/*/locations/*}/tools"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateTool",
+              "fullName": "google.cloud.dialogflow.v2.Tools.UpdateTool",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v2/{tool.name=projects/*/locations/*/tools/*}"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "shortName": "Versions",
           "fullName": "google.cloud.dialogflow.v2.Versions",
           "methods": [
@@ -85852,12 +86841,15 @@
         "google.cloud.dialogflow.v2.EntityTypes",
         "google.cloud.dialogflow.v2.Environments",
         "google.cloud.dialogflow.v2.Fulfillments",
+        "google.cloud.dialogflow.v2.GeneratorEvaluations",
         "google.cloud.dialogflow.v2.Generators",
         "google.cloud.dialogflow.v2.Intents",
         "google.cloud.dialogflow.v2.KnowledgeBases",
         "google.cloud.dialogflow.v2.Participants",
         "google.cloud.dialogflow.v2.SessionEntityTypes",
         "google.cloud.dialogflow.v2.Sessions",
+        "google.cloud.dialogflow.v2.SipTrunks",
+        "google.cloud.dialogflow.v2.Tools",
         "google.cloud.dialogflow.v2.Versions",
         "google.cloud.location.Locations",
         "google.longrunning.Operations"
@@ -98222,32 +99214,32 @@
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Cloud.GeminiDataAnalytics.V1Alpha": 8
+            "Google.Cloud.GeminiDataAnalytics.V1Alpha": 9
           }
         },
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/geminidataanalytics/apiv1alpha/geminidataanalyticspb;geminidataanalyticspb": 8
+            "cloud.google.com/go/geminidataanalytics/apiv1alpha/geminidataanalyticspb;geminidataanalyticspb": 9
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 8
+            "true": 9
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.cloud.geminidataanalytics.v1alpha": 8
+            "com.google.cloud.geminidataanalytics.v1alpha": 9
           }
         },
         "php_namespace": {
           "valueCounts": {
-            "Google\\Cloud\\GeminiDataAnalytics\\V1alpha": 8
+            "Google\\Cloud\\GeminiDataAnalytics\\V1alpha": 9
           }
         },
         "ruby_package": {
           "valueCounts": {
-            "Google::Cloud::GeminiDataAnalytics::V1alpha": 8
+            "Google::Cloud::GeminiDataAnalytics::V1alpha": 9
           }
         }
       },
@@ -98268,6 +99260,17 @@
               ]
             },
             {
+              "shortName": "CreateDataAgentSync",
+              "fullName": "google.cloud.geminidataanalytics.v1alpha.DataAgentService.CreateDataAgentSync",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1alpha/{parent=projects/*/locations/*}/dataAgents:createSync"
+                }
+              ]
+            },
+            {
               "shortName": "DeleteDataAgent",
               "fullName": "google.cloud.geminidataanalytics.v1alpha.DataAgentService.DeleteDataAgent",
               "mode": "UNARY",
@@ -98275,6 +99278,17 @@
                 {
                   "httpMethod": "DELETE",
                   "path": "/v1alpha/{name=projects/*/locations/*/dataAgents/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "DeleteDataAgentSync",
+              "fullName": "google.cloud.geminidataanalytics.v1alpha.DataAgentService.DeleteDataAgentSync",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/v1alpha/{name=projects/*/locations/*/dataAgents/*}:deleteSync"
                 }
               ]
             },
@@ -98341,6 +99355,17 @@
                 {
                   "httpMethod": "PATCH",
                   "path": "/v1alpha/{data_agent.name=projects/*/locations/*/dataAgents/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateDataAgentSync",
+              "fullName": "google.cloud.geminidataanalytics.v1alpha.DataAgentService.UpdateDataAgentSync",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v1alpha/{data_agent.name=projects/*/locations/*/dataAgents/*}:updateSync"
                 }
               ]
             }
@@ -98415,6 +99440,17 @@
                   "path": "/v1alpha/{parent=projects/*/locations/*/conversations/*}/messages"
                 }
               ]
+            },
+            {
+              "shortName": "QueryData",
+              "fullName": "google.cloud.geminidataanalytics.v1alpha.DataChatService.QueryData",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1alpha/{parent=projects/*/locations/*}:queryData"
+                }
+              ]
             }
           ]
         }
@@ -98446,32 +99482,32 @@
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Cloud.GeminiDataAnalytics.V1Beta": 8
+            "Google.Cloud.GeminiDataAnalytics.V1Beta": 9
           }
         },
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/geminidataanalytics/apiv1beta/geminidataanalyticspb;geminidataanalyticspb": 8
+            "cloud.google.com/go/geminidataanalytics/apiv1beta/geminidataanalyticspb;geminidataanalyticspb": 9
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 8
+            "true": 9
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.cloud.geminidataanalytics.v1beta": 8
+            "com.google.cloud.geminidataanalytics.v1beta": 9
           }
         },
         "php_namespace": {
           "valueCounts": {
-            "Google\\Cloud\\GeminiDataAnalytics\\V1beta": 8
+            "Google\\Cloud\\GeminiDataAnalytics\\V1beta": 9
           }
         },
         "ruby_package": {
           "valueCounts": {
-            "Google::Cloud::GeminiDataAnalytics::V1beta": 8
+            "Google::Cloud::GeminiDataAnalytics::V1beta": 9
           }
         }
       },
@@ -98492,6 +99528,17 @@
               ]
             },
             {
+              "shortName": "CreateDataAgentSync",
+              "fullName": "google.cloud.geminidataanalytics.v1beta.DataAgentService.CreateDataAgentSync",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1beta/{parent=projects/*/locations/*}/dataAgents:createSync"
+                }
+              ]
+            },
+            {
               "shortName": "DeleteDataAgent",
               "fullName": "google.cloud.geminidataanalytics.v1beta.DataAgentService.DeleteDataAgent",
               "mode": "UNARY",
@@ -98499,6 +99546,17 @@
                 {
                   "httpMethod": "DELETE",
                   "path": "/v1beta/{name=projects/*/locations/*/dataAgents/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "DeleteDataAgentSync",
+              "fullName": "google.cloud.geminidataanalytics.v1beta.DataAgentService.DeleteDataAgentSync",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/v1beta/{name=projects/*/locations/*/dataAgents/*}:deleteSync"
                 }
               ]
             },
@@ -98565,6 +99623,17 @@
                 {
                   "httpMethod": "PATCH",
                   "path": "/v1beta/{data_agent.name=projects/*/locations/*/dataAgents/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateDataAgentSync",
+              "fullName": "google.cloud.geminidataanalytics.v1beta.DataAgentService.UpdateDataAgentSync",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v1beta/{data_agent.name=projects/*/locations/*/dataAgents/*}:updateSync"
                 }
               ]
             }
@@ -98637,6 +99706,17 @@
                 {
                   "httpMethod": "GET",
                   "path": "/v1beta/{parent=projects/*/locations/*/conversations/*}/messages"
+                }
+              ]
+            },
+            {
+              "shortName": "QueryData",
+              "fullName": "google.cloud.geminidataanalytics.v1beta.DataChatService.QueryData",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1beta/{parent=projects/*/locations/*}:queryData"
                 }
               ]
             }
@@ -103496,6 +104576,83 @@
         "google.longrunning.Operations"
       ],
       "nameInServiceConfig": "lustre.googleapis.com"
+    },
+    {
+      "id": "google.cloud.maintenance.api.v1",
+      "directory": "google/cloud/maintenance/api/v1",
+      "version": "v1",
+      "majorVersion": "v1",
+      "hostName": "maintenance.googleapis.com",
+      "title": "Maintenance API",
+      "description": "The Maintenance API provides a centralized view of planned disruptive maintenance events across supported Google Cloud products. It offers users visibility into upcoming, ongoing, and completed maintenance, along with controls to manage certain maintenance activities, such as maintenance windows, rescheduling, and on-demand updates.",
+      "importDirectories": [
+        "google/api",
+        "google/protobuf"
+      ],
+      "options": {
+        "go_package": {
+          "valueCounts": {
+            "cloud.google.com/go/maintenance/api/apiv1/apipb;apipb": 1
+          }
+        },
+        "java_multiple_files": {
+          "valueCounts": {
+            "true": 1
+          }
+        },
+        "java_package": {
+          "valueCounts": {
+            "com.google.cloud.maintenance.api.v1": 1
+          }
+        }
+      },
+      "services": [
+        {
+          "shortName": "Maintenance",
+          "fullName": "google.cloud.maintenance.api.v1.Maintenance",
+          "methods": [
+            {
+              "shortName": "GetResourceMaintenance",
+              "fullName": "google.cloud.maintenance.api.v1.Maintenance.GetResourceMaintenance",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{name=projects/*/locations/*/resourceMaintenances/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListResourceMaintenances",
+              "fullName": "google.cloud.maintenance.api.v1.Maintenance.ListResourceMaintenances",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{parent=projects/*/locations/*}/resourceMaintenances"
+                }
+              ]
+            },
+            {
+              "shortName": "SummarizeMaintenances",
+              "fullName": "google.cloud.maintenance.api.v1.Maintenance.SummarizeMaintenances",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{parent=projects/*/locations/*}/resourceMaintenances:summarize"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "configFile": "maintenance_v1.yaml",
+      "serviceConfigApiNames": [
+        "google.cloud.location.Locations",
+        "google.cloud.maintenance.api.v1.Maintenance"
+      ],
+      "nameInServiceConfig": "maintenance.googleapis.com"
     },
     {
       "id": "google.cloud.maintenance.api.v1beta",
@@ -111682,36 +112839,97 @@
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Cloud.NetworkSecurity.V1Beta1": 6
+            "Google.Cloud.NetworkSecurity.V1Beta1": 7
           }
         },
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/networksecurity/apiv1beta1/networksecuritypb;networksecuritypb": 6
+            "cloud.google.com/go/networksecurity/apiv1beta1/networksecuritypb;networksecuritypb": 7
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 6
+            "true": 7
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.cloud.networksecurity.v1beta1": 6
+            "com.google.cloud.networksecurity.v1beta1": 7
           }
         },
         "php_namespace": {
           "valueCounts": {
-            "Google\\Cloud\\NetworkSecurity\\V1beta1": 6
+            "Google\\Cloud\\NetworkSecurity\\V1beta1": 7
           }
         },
         "ruby_package": {
           "valueCounts": {
-            "Google::Cloud::NetworkSecurity::V1beta1": 6
+            "Google::Cloud::NetworkSecurity::V1beta1": 7
           }
         }
       },
       "services": [
+        {
+          "shortName": "DnsThreatDetectorService",
+          "fullName": "google.cloud.networksecurity.v1beta1.DnsThreatDetectorService",
+          "methods": [
+            {
+              "shortName": "CreateDnsThreatDetector",
+              "fullName": "google.cloud.networksecurity.v1beta1.DnsThreatDetectorService.CreateDnsThreatDetector",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1beta1/{parent=projects/*/locations/*}/dnsThreatDetectors"
+                }
+              ]
+            },
+            {
+              "shortName": "DeleteDnsThreatDetector",
+              "fullName": "google.cloud.networksecurity.v1beta1.DnsThreatDetectorService.DeleteDnsThreatDetector",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/v1beta1/{name=projects/*/locations/*/dnsThreatDetectors/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "GetDnsThreatDetector",
+              "fullName": "google.cloud.networksecurity.v1beta1.DnsThreatDetectorService.GetDnsThreatDetector",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1beta1/{name=projects/*/locations/*/dnsThreatDetectors/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListDnsThreatDetectors",
+              "fullName": "google.cloud.networksecurity.v1beta1.DnsThreatDetectorService.ListDnsThreatDetectors",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1beta1/{parent=projects/*/locations/*}/dnsThreatDetectors"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateDnsThreatDetector",
+              "fullName": "google.cloud.networksecurity.v1beta1.DnsThreatDetectorService.UpdateDnsThreatDetector",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v1beta1/{dns_threat_detector.name=projects/*/locations/*/dnsThreatDetectors/*}"
+                }
+              ]
+            }
+          ]
+        },
         {
           "shortName": "NetworkSecurity",
           "fullName": "google.cloud.networksecurity.v1beta1.NetworkSecurity",
@@ -111887,6 +113105,7 @@
       "configFile": "networksecurity_v1beta1.yaml",
       "serviceConfigApiNames": [
         "google.cloud.location.Locations",
+        "google.cloud.networksecurity.v1beta1.DnsThreatDetectorService",
         "google.cloud.networksecurity.v1beta1.NetworkSecurity",
         "google.iam.v1.IAMPolicy",
         "google.longrunning.Operations"
@@ -133994,22 +135213,24 @@
       "importDirectories": [
         "google/api",
         "google/cloud/sql/v1",
-        "google/protobuf"
+        "google/protobuf",
+        "google/rpc",
+        "google/type"
       ],
       "options": {
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/sql/apiv1/sqlpb;sqlpb": 15
+            "cloud.google.com/go/sql/apiv1/sqlpb;sqlpb": 17
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 15
+            "true": 17
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.cloud.sql.v1": 15
+            "com.google.cloud.sql.v1": 17
           }
         }
       },
@@ -134063,6 +135284,67 @@
                 {
                   "httpMethod": "GET",
                   "path": "/v1/projects/{project}/instances/{instance}/backupRuns"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shortName": "SqlBackupsService",
+          "fullName": "google.cloud.sql.v1.SqlBackupsService",
+          "methods": [
+            {
+              "shortName": "CreateBackup",
+              "fullName": "google.cloud.sql.v1.SqlBackupsService.CreateBackup",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=projects/*}/backups"
+                }
+              ]
+            },
+            {
+              "shortName": "DeleteBackup",
+              "fullName": "google.cloud.sql.v1.SqlBackupsService.DeleteBackup",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/v1/{name=projects/*/backups/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "GetBackup",
+              "fullName": "google.cloud.sql.v1.SqlBackupsService.GetBackup",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{name=projects/*/backups/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListBackups",
+              "fullName": "google.cloud.sql.v1.SqlBackupsService.ListBackups",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/{parent=projects/*}/backups"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateBackup",
+              "fullName": "google.cloud.sql.v1.SqlBackupsService.UpdateBackup",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/v1/{backup.name=projects/*/backups/*}"
                 }
               ]
             }
@@ -134173,6 +135455,10 @@
           "fullName": "google.cloud.sql.v1.SqlEventsService"
         },
         {
+          "shortName": "SqlFeatureEligibilityService",
+          "fullName": "google.cloud.sql.v1.SqlFeatureEligibilityService"
+        },
+        {
           "shortName": "SqlFlagsService",
           "fullName": "google.cloud.sql.v1.SqlFlagsService",
           "methods": [
@@ -134213,6 +135499,17 @@
               ]
             },
             {
+              "shortName": "AddEntraIdCertificate",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.AddEntraIdCertificate",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/projects/{project}/instances/{instance}/addEntraIdCertificate"
+                }
+              ]
+            },
+            {
               "shortName": "AddServerCa",
               "fullName": "google.cloud.sql.v1.SqlInstancesService.AddServerCa",
               "mode": "UNARY",
@@ -134220,6 +135517,17 @@
                 {
                   "httpMethod": "POST",
                   "path": "/v1/projects/{project}/instances/{instance}/addServerCa"
+                }
+              ]
+            },
+            {
+              "shortName": "AddServerCertificate",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.AddServerCertificate",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/projects/{project}/instances/{instance}/addServerCertificate"
                 }
               ]
             },
@@ -134275,6 +135583,17 @@
                 {
                   "httpMethod": "POST",
                   "path": "/v1/projects/{project}/instances/{instance}/demoteMaster"
+                }
+              ]
+            },
+            {
+              "shortName": "ExecuteSql",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.ExecuteSql",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/projects/{project}/instances/{instance}/executeSql"
                 }
               ]
             },
@@ -134367,6 +135686,17 @@
               ]
             },
             {
+              "shortName": "ListEntraIdCertificates",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.ListEntraIdCertificates",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/projects/{project}/instances/{instance}/listEntraIdCertificates"
+                }
+              ]
+            },
+            {
               "shortName": "ListServerCas",
               "fullName": "google.cloud.sql.v1.SqlInstancesService.ListServerCas",
               "mode": "UNARY",
@@ -134374,6 +135704,17 @@
                 {
                   "httpMethod": "GET",
                   "path": "/v1/projects/{project}/instances/{instance}/listServerCas"
+                }
+              ]
+            },
+            {
+              "shortName": "ListServerCertificates",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.ListServerCertificates",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/v1/projects/{project}/instances/{instance}/listServerCertificates"
                 }
               ]
             },
@@ -134396,6 +135737,28 @@
                 {
                   "httpMethod": "POST",
                   "path": "/v1/projects/{project}/instances/{instance}/performDiskShrink"
+                }
+              ]
+            },
+            {
+              "shortName": "PointInTimeRestore",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.PointInTimeRestore",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{parent=projects/*}:pointInTimeRestore"
+                }
+              ]
+            },
+            {
+              "shortName": "PreCheckMajorVersionUpgrade",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.PreCheckMajorVersionUpgrade",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/projects/{project}/instances/{instance}/preCheckMajorVersionUpgrade"
                 }
               ]
             },
@@ -134488,6 +135851,17 @@
               ]
             },
             {
+              "shortName": "RotateEntraIdCertificate",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.RotateEntraIdCertificate",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/projects/{project}/instances/{instance}/rotateEntraIdCertificate"
+                }
+              ]
+            },
+            {
               "shortName": "RotateServerCa",
               "fullName": "google.cloud.sql.v1.SqlInstancesService.RotateServerCa",
               "mode": "UNARY",
@@ -134495,6 +135869,17 @@
                 {
                   "httpMethod": "POST",
                   "path": "/v1/projects/{project}/instances/{instance}/rotateServerCa"
+                }
+              ]
+            },
+            {
+              "shortName": "RotateServerCertificate",
+              "fullName": "google.cloud.sql.v1.SqlInstancesService.RotateServerCertificate",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/projects/{project}/instances/{instance}/rotateServerCertificate"
                 }
               ]
             },
@@ -134753,6 +136138,7 @@
       "serviceConfigApiNames": [
         "google.cloud.location.Locations",
         "google.cloud.sql.v1.SqlBackupRunsService",
+        "google.cloud.sql.v1.SqlBackupsService",
         "google.cloud.sql.v1.SqlConnectService",
         "google.cloud.sql.v1.SqlDatabasesService",
         "google.cloud.sql.v1.SqlFlagsService",
@@ -134776,7 +136162,9 @@
       "importDirectories": [
         "google/api",
         "google/cloud/sql/v1beta4",
-        "google/protobuf"
+        "google/protobuf",
+        "google/rpc",
+        "google/type"
       ],
       "options": {
         "go_package": {
@@ -134841,6 +136229,67 @@
                 {
                   "httpMethod": "GET",
                   "path": "/sql/v1beta4/projects/{project}/instances/{instance}/backupRuns"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shortName": "SqlBackupsService",
+          "fullName": "google.cloud.sql.v1beta4.SqlBackupsService",
+          "methods": [
+            {
+              "shortName": "CreateBackup",
+              "fullName": "google.cloud.sql.v1beta4.SqlBackupsService.CreateBackup",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/sql/v1beta4/{parent=projects/*}/backups"
+                }
+              ]
+            },
+            {
+              "shortName": "DeleteBackup",
+              "fullName": "google.cloud.sql.v1beta4.SqlBackupsService.DeleteBackup",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "DELETE",
+                  "path": "/sql/v1beta4/{name=projects/*/backups/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "GetBackup",
+              "fullName": "google.cloud.sql.v1beta4.SqlBackupsService.GetBackup",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/sql/v1beta4/{name=projects/*/backups/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ListBackups",
+              "fullName": "google.cloud.sql.v1beta4.SqlBackupsService.ListBackups",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/sql/v1beta4/{parent=projects/*}/backups"
+                }
+              ]
+            },
+            {
+              "shortName": "UpdateBackup",
+              "fullName": "google.cloud.sql.v1beta4.SqlBackupsService.UpdateBackup",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "PATCH",
+                  "path": "/sql/v1beta4/{backup.name=projects/*/backups/*}"
                 }
               ]
             }
@@ -134983,6 +136432,17 @@
               ]
             },
             {
+              "shortName": "AddEntraIdCertificate",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.AddEntraIdCertificate",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/sql/v1beta4/projects/{project}/instances/{instance}/addEntraIdCertificate"
+                }
+              ]
+            },
+            {
               "shortName": "AddServerCa",
               "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.AddServerCa",
               "mode": "UNARY",
@@ -134990,6 +136450,17 @@
                 {
                   "httpMethod": "POST",
                   "path": "/sql/v1beta4/projects/{project}/instances/{instance}/addServerCa"
+                }
+              ]
+            },
+            {
+              "shortName": "AddServerCertificate",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.AddServerCertificate",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/sql/v1beta4/projects/{project}/instances/{instance}/addServerCertificate"
                 }
               ]
             },
@@ -135045,6 +136516,17 @@
                 {
                   "httpMethod": "POST",
                   "path": "/sql/v1beta4/projects/{project}/instances/{instance}/demoteMaster"
+                }
+              ]
+            },
+            {
+              "shortName": "ExecuteSql",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.ExecuteSql",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/sql/v1beta4/projects/{project}/instances/{instance}/executeSql"
                 }
               ]
             },
@@ -135137,6 +136619,17 @@
               ]
             },
             {
+              "shortName": "ListEntraIdCertificates",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.ListEntraIdCertificates",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/sql/v1beta4/projects/{project}/instances/{instance}/listEntraIdCertificates"
+                }
+              ]
+            },
+            {
               "shortName": "ListServerCas",
               "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.ListServerCas",
               "mode": "UNARY",
@@ -135144,6 +136637,17 @@
                 {
                   "httpMethod": "GET",
                   "path": "/sql/v1beta4/projects/{project}/instances/{instance}/listServerCas"
+                }
+              ]
+            },
+            {
+              "shortName": "ListServerCertificates",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.ListServerCertificates",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "GET",
+                  "path": "/sql/v1beta4/projects/{project}/instances/{instance}/listServerCertificates"
                 }
               ]
             },
@@ -135166,6 +136670,28 @@
                 {
                   "httpMethod": "POST",
                   "path": "/sql/v1beta4/projects/{project}/instances/{instance}/performDiskShrink"
+                }
+              ]
+            },
+            {
+              "shortName": "PointInTimeRestore",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.PointInTimeRestore",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/sql/v1beta4/{parent=projects/*}:pointInTimeRestore"
+                }
+              ]
+            },
+            {
+              "shortName": "PreCheckMajorVersionUpgrade",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.PreCheckMajorVersionUpgrade",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/sql/v1beta4/projects/{project}/instances/{instance}/preCheckMajorVersionUpgrade"
                 }
               ]
             },
@@ -135258,6 +136784,17 @@
               ]
             },
             {
+              "shortName": "RotateEntraIdCertificate",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.RotateEntraIdCertificate",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/sql/v1beta4/projects/{project}/instances/{instance}/rotateEntraIdCertificate"
+                }
+              ]
+            },
+            {
               "shortName": "RotateServerCa",
               "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.RotateServerCa",
               "mode": "UNARY",
@@ -135265,6 +136802,17 @@
                 {
                   "httpMethod": "POST",
                   "path": "/sql/v1beta4/projects/{project}/instances/{instance}/rotateServerCa"
+                }
+              ]
+            },
+            {
+              "shortName": "RotateServerCertificate",
+              "fullName": "google.cloud.sql.v1beta4.SqlInstancesService.RotateServerCertificate",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/sql/v1beta4/projects/{project}/instances/{instance}/rotateServerCertificate"
                 }
               ]
             },
@@ -135519,6 +137067,7 @@
       "serviceConfigApiNames": [
         "google.cloud.location.Locations",
         "google.cloud.sql.v1beta4.SqlBackupRunsService",
+        "google.cloud.sql.v1beta4.SqlBackupsService",
         "google.cloud.sql.v1beta4.SqlConnectService",
         "google.cloud.sql.v1beta4.SqlDatabasesService",
         "google.cloud.sql.v1beta4.SqlFlagsService",
@@ -151257,32 +152806,32 @@
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Cloud.ArtifactRegistry.V1": 16
+            "Google.Cloud.ArtifactRegistry.V1": 17
           }
         },
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/artifactregistry/apiv1/artifactregistrypb;artifactregistrypb": 16
+            "cloud.google.com/go/artifactregistry/apiv1/artifactregistrypb;artifactregistrypb": 17
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 16
+            "true": 17
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.devtools.artifactregistry.v1": 16
+            "com.google.devtools.artifactregistry.v1": 17
           }
         },
         "php_namespace": {
           "valueCounts": {
-            "Google\\Cloud\\ArtifactRegistry\\V1": 16
+            "Google\\Cloud\\ArtifactRegistry\\V1": 17
           }
         },
         "ruby_package": {
           "valueCounts": {
-            "Google::Cloud::ArtifactRegistry::V1": 16
+            "Google::Cloud::ArtifactRegistry::V1": 17
           }
         }
       },
@@ -151420,6 +152969,17 @@
                 {
                   "httpMethod": "DELETE",
                   "path": "/v1/{name=projects/*/locations/*/repositories/*/packages/*/versions/*}"
+                }
+              ]
+            },
+            {
+              "shortName": "ExportArtifact",
+              "fullName": "google.devtools.artifactregistry.v1.ArtifactRegistry.ExportArtifact",
+              "mode": "UNARY",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{repository=projects/*/locations/*/repositories/*}:exportArtifact"
                 }
               ]
             },
@@ -154999,38 +156559,38 @@
       "options": {
         "csharp_namespace": {
           "valueCounts": {
-            "Google.Cloud.Firestore.V1": 8
+            "Google.Cloud.Firestore.V1": 10
           }
         },
         "go_package": {
           "valueCounts": {
-            "cloud.google.com/go/firestore/apiv1/firestorepb;firestorepb": 8
+            "cloud.google.com/go/firestore/apiv1/firestorepb;firestorepb": 10
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 8
+            "true": 10
           }
         },
         "java_package": {
           "valueCounts": {
-            "com.google.firestore.v1": 8
+            "com.google.firestore.v1": 10
           }
         },
         "objc_class_prefix": {
           "valueCounts": {
-            "": 1,
-            "GCFS": 7
+            "": 2,
+            "GCFS": 8
           }
         },
         "php_namespace": {
           "valueCounts": {
-            "Google\\Cloud\\Firestore\\V1": 8
+            "Google\\Cloud\\Firestore\\V1": 10
           }
         },
         "ruby_package": {
           "valueCounts": {
-            "Google::Cloud::Firestore::V1": 8
+            "Google::Cloud::Firestore::V1": 10
           }
         }
       },
@@ -155102,6 +156662,17 @@
                 {
                   "httpMethod": "DELETE",
                   "path": "/v1/{name=projects/*/databases/*/documents/*/**}"
+                }
+              ]
+            },
+            {
+              "shortName": "ExecutePipeline",
+              "fullName": "google.firestore.v1.Firestore.ExecutePipeline",
+              "mode": "SERVER_STREAMING",
+              "bindings": [
+                {
+                  "httpMethod": "POST",
+                  "path": "/v1/{database=projects/*/databases/*}/documents:executePipeline"
                 }
               ]
             },
@@ -170163,22 +171734,22 @@
       "options": {
         "go_package": {
           "valueCounts": {
-            "google.golang.org/genproto/googleapis/grafeas/v1;grafeas": 22
+            "google.golang.org/genproto/googleapis/grafeas/v1;grafeas": 23
           }
         },
         "java_multiple_files": {
           "valueCounts": {
-            "true": 22
+            "true": 23
           }
         },
         "java_package": {
           "valueCounts": {
-            "io.grafeas.v1": 22
+            "io.grafeas.v1": 23
           }
         },
         "objc_class_prefix": {
           "valueCounts": {
-            "GRA": 22
+            "GRA": 23
           }
         }
       },
